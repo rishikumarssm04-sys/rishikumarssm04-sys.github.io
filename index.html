@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishi Kumar — MCA, Cyber Security &amp; Forensics</title>
+<meta name="description" content="Portfolio of Rishi Kumar, MCA (CS &amp; Forensic) student at Parul University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">
+      <img src="assets/rishi.jpg" alt="" class="nav-avatar">
+      <span class="nav-logo">RK<span class="dot">.</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about"><span class="tag">01</span>Profile</a>
+      <a href="#education"><span class="tag">02</span>Education</a>
+      <a href="#skills"><span class="tag">03</span>Skillset</a>
+      <a href="#projects"><span class="tag">04</span>Casework</a>
+      <a href="#contact"><span class="tag">05</span>Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <canvas id="netCanvas" class="hero-canvas"></canvas>
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="case-stamp">
+        <span class="stamp-label">CASE FILE</span>
+        <span class="stamp-no">#RK-2025-MCA</span>
+        <span class="stamp-status">OPEN</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line" data-reveal>RISHI</span>
+        <span class="line grad" data-reveal>KUMAR</span>
+      </h1>
+
+      <p class="hero-role" data-reveal>
+        <span class="type-cursor" id="typeTarget"></span>
+      </p>
+
+      <p class="hero-desc" data-reveal>
+        MCA student specializing in <strong>Cyber Security &amp; Forensics</strong> at Parul University, Vadodara.
+        Background in computer applications, systems and databases — now digging into the evidence side of computing.
+      </p>
+
+      <div class="hero-actions" data-reveal>
+        <a href="#projects" class="btn btn-primary">View Casework</a>
+        <a href="#contact" class="btn btn-ghost">Open Contact Sheet</a>
+      </div>
+
+      <div class="hero-meta" data-reveal>
+        <div class="meta-item"><span class="meta-k">LOCATION</span><span class="meta-v">Vadodara, Gujarat, IN</span></div>
+        <div class="meta-item"><span class="meta-k">FOCUS</span><span class="meta-v">Cyber Security &amp; Digital Forensics</span></div>
+        <div class="meta-item"><span class="meta-k">STATUS</span><span class="meta-v">Available for internships</span></div>
+      </div>
+    </div>
+
+    <div class="hero-photo" data-reveal>
+      <div class="scan-frame">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <div class="rec-tag"><span class="rec-dot"></span>LIVE</div>
+        <img src="assets/rishi.jpg" alt="Rishi Kumar" class="scan-photo">
+        <div class="scan-sweep"></div>
+      </div>
+      <div class="verify-readout">
+        <span class="v-line">SUBJECT: <strong>RISHI KUMAR</strong></span>
+        <span class="v-line">STATUS: <strong class="ok">VERIFIED ✓</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scan-line"></div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="exhibit-tag">EXHIBIT A</span>
+      <h2>Profile Summary</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text" data-reveal>
+        <p>
+          I'm Rishi — currently pursuing my <strong>MCA in Cyber Security &amp; Forensics</strong> at
+          Parul University (CGPA 8.37/10), after finishing my <strong>BCA</strong> from Shershah College,
+          Sasaram with a First Division. Originally from Rohtas, Bihar, now based in Vadodara, Gujarat.
+        </p>
+        <p>
+          My interest lies in network security, digital forensics and cyber threat analysis — identifying
+          vulnerabilities, investigating incidents, and understanding how attacks are detected and traced.
+          I've applied this through team projects like a Cyber Threat Intelligence Dashboard and a
+          Ransomware Detection System, and I'm actively building toward a career in information security.
+        </p>
+      </div>
+      <div class="fingerprint-card" data-reveal>
+        <svg viewBox="0 0 200 200" class="fingerprint-svg" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="100" cy="100" r="20"/>
+            <circle cx="100" cy="100" r="32"/>
+            <circle cx="100" cy="100" r="44"/>
+            <circle cx="100" cy="100" r="56"/>
+            <circle cx="100" cy="100" r="68"/>
+            <circle cx="100" cy="100" r="80"/>
+          </g>
+        </svg>
+        <div class="fp-caption">SUBJECT VERIFIED</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="section alt" id="education">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="exhibit-tag">EXHIBIT B</span>
+      <h2>Academic Record</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-year">2025 — 2027</span>
+            <span class="tl-badge">IN PROGRESS</span>
+          </div>
+          <h3>M.C.A. — Cyber Security &amp; Forensics</h3>
+          <p class="tl-org">Parul Institute of Engineering &amp; Technology, Parul University</p>
+          <p class="tl-score">CGPA: 8.37 / 10</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-year">2021 — 2024</span>
+            <span class="tl-badge done">FIRST DIVISION</span>
+          </div>
+          <h3>B.C.A. — Bachelor of Computer Application</h3>
+          <p class="tl-org">Shershah College, Sasaram, Rohtas · Veer Kunwar Singh University, Ara</p>
+          <p class="tl-score">70.61% · Aggregate 3213 / 4550</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-year">2021</span>
+            <span class="tl-badge done">PASS</span>
+          </div>
+          <h3>Intermediate (12th) — Science</h3>
+          <p class="tl-org">S. Sec. +2 School, Chaukhanda Chitauli, Rohtas · BSEB</p>
+          <p class="tl-score">61% · Physics, Chemistry, Biology</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-reveal>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-year">2019</span>
+            <span class="tl-badge done">1ST DIV.</span>
+          </div>
+          <h3>Secondary (10th)</h3>
+          <p class="tl-org">H/S Chaukhandi Path, Sasaram, Rohtas · BSEB</p>
+          <p class="tl-score">60.80%</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section" id="skills">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="exhibit-tag">EXHIBIT C</span>
+      <h2>Skill Inventory</h2>
+      <p class="section-sub">Logged from coursework across BCA &amp; MCA — programming, systems, data and security.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal>
+        <span class="skill-index">01</span>
+        <h3>Programming</h3>
+        <div class="chip-row">
+          <span class="chip">C</span><span class="chip">C++</span><span class="chip">Java</span>
+          <span class="chip">Python</span><span class="chip">PHP</span><span class="chip">OOP</span>
+        </div>
+      </div>
+      <div class="skill-card" data-reveal>
+        <span class="skill-index">02</span>
+        <h3>Systems &amp; Networks</h3>
+        <div class="chip-row">
+          <span class="chip">Linux OS</span><span class="chip">Windows</span>
+          <span class="chip">Computer Networks</span><span class="chip">OS Concepts</span>
+        </div>
+      </div>
+      <div class="skill-card" data-reveal>
+        <span class="skill-index">03</span>
+        <h3>Data &amp; Databases</h3>
+        <div class="chip-row">
+          <span class="chip">DBMS</span><span class="chip">MySQL</span><span class="chip">Oracle RDBMS</span>
+          <span class="chip">FoxPro</span>
+        </div>
+      </div>
+      <div class="skill-card" data-reveal>
+        <span class="skill-index">04</span>
+        <h3>Security &amp; Forensics</h3>
+        <div class="chip-row">
+          <span class="chip">Cyber Security</span><span class="chip">Digital Forensics</span>
+          <span class="chip">Threat Intelligence</span>
+        </div>
+      </div>
+      <div class="skill-card" data-reveal>
+        <span class="skill-index">05</span>
+        <h3>Web &amp; Frameworks</h3>
+        <div class="chip-row">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+          <span class="chip">Node.js</span><span class="chip">Bootstrap</span>
+        </div>
+      </div>
+      <div class="skill-card" data-reveal>
+        <span class="skill-index">06</span>
+        <h3>Tools &amp; Soft Skills</h3>
+        <div class="chip-row">
+          <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span>
+          <span class="chip">Team Work</span><span class="chip">Communication</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cert-strip" data-reveal>
+      <span class="cert-label">CERTIFICATIONS —</span>
+      <span class="chip">Java (Simplilearn)</span>
+      <span class="chip">Python (Simplilearn)</span>
+      <span class="chip">KYP (BSDM)</span>
+      <span class="chip">EHAO (ESSCOF)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS / CASEWORK ===== -->
+<section class="section alt" id="projects">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="exhibit-tag">EXHIBIT D</span>
+      <h2>Casework / Projects</h2>
+      <p class="section-sub">Real cases from the file — swap in GitHub links once repos are public.</p>
+    </div>
+
+    <div class="case-grid">
+      <div class="case-card" data-reveal>
+        <div class="case-card-head">
+          <span class="case-no">CASE 001</span>
+          <span class="case-tape done">CLOSED — SOLVED</span>
+        </div>
+        <h3>Cyber Threat Intelligence Dashboard</h3>
+        <p>
+          A centralized web dashboard for security monitoring — threat management, IOC tracking,
+          vulnerability records, automatic alert generation for High/Critical threats, and live
+          attack simulation with interactive Chart.js visualizations. Built as an MCA Sem III team
+          project (with Aryan Panwar &amp; Sudhanshu Ranjan) under Prof. Mohd Affan Sheikh, Parul University.
+        </p>
+        <div class="chip-row small">
+          <span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">Bootstrap 5</span>
+          <span class="chip">Chart.js</span><span class="chip">JavaScript</span><span class="chip">XAMPP</span>
+        </div>
+        <div class="case-links">
+          <a href="#" class="case-link">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="case-card" data-reveal>
+        <div class="case-card-head">
+          <span class="case-no">CASE 002</span>
+          <span class="case-tape done">CLOSED — SOLVED</span>
+        </div>
+        <h3>Ransomware Detection System</h3>
+        <p>
+          A detection system built to identify ransomware-style behaviour and flag it before it
+          spreads — combining a Java-based detection engine with a MySQL-backed record store and
+          a simple web interface for monitoring results.
+        </p>
+        <div class="chip-row small">
+          <span class="chip">Java</span><span class="chip">MySQL</span><span class="chip">HTML</span><span class="chip">CSS</span>
+        </div>
+        <div class="case-links">
+          <a href="#" class="case-link">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="case-card in-progress" data-reveal>
+        <div class="case-card-head">
+          <span class="case-no">CASE 003</span>
+          <span class="case-tape">IN PROGRESS</span>
+        </div>
+        <h3>Next Case File — Under Investigation</h3>
+        <p>
+          A new project is currently being built. Details, tech stack and outcome will be logged
+          here once it's complete.
+        </p>
+        <div class="chip-row small">
+          <span class="chip">TBD</span>
+        </div>
+        <div class="case-links">
+          <span class="case-link muted">Coming soon</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact" id="contact">
+  <div class="section-inner">
+    <div class="section-head" data-reveal>
+      <span class="exhibit-tag">EXHIBIT E</span>
+      <h2>Contact Sheet</h2>
+      <p class="section-sub">Open to internships, entry-level roles and collaboration in security &amp; software.</p>
+    </div>
+
+    <div class="contact-grid" data-reveal>
+      <a class="contact-card" href="mailto:rishikumarssm04@gmail.com">
+        <span class="contact-k">EMAIL</span>
+        <span class="contact-v">rishikumarssm04@gmail.com</span>
+      </a>
+      <a class="contact-card" href="tel:+918102379891">
+        <span class="contact-k">PHONE</span>
+        <span class="contact-v">+91 81023 79891</span>
+      </a>
+      <a class="contact-card" href="https://www.linkedin.com/in/rishi-kumar-78a6212a4/" target="_blank" rel="noopener">
+        <span class="contact-k">LINKEDIN</span>
+        <span class="contact-v">/rishi-kumar</span>
+      </a>
+      <a class="contact-card" href="https://github.com/rishikumarssm04-sys" target="_blank" rel="noopener">
+        <span class="contact-k">GITHUB</span>
+        <span class="contact-v">@rishikumarssm04-sys</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>© 2026 Rishi Kumar</span>
+    <span class="footer-case">CASE #RK-2025-MCA — STATUS: OPEN</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
